@@ -1,27 +1,26 @@
-<!-- # 👋 Hi there, I'm Tanmay!! -->
-<h1 align="center">👋 Hi there, I'm Tanmay!!</h1>
-<p align="center"><b>Just a computer programmer!</b></p>
-
 <p align="center">
-  <img align="center" alt="GIF" src="https://media.giphy.com/media/28IVbVe3oQpCBXF37f/giphy.gif" />
-  <br />
-  <br />
-  
-  <ul>
-    <li>🎓 I'm pursuing a Master's in Computer Science from SUNY Binghamton.</li>
-    <li>🔱 I'm currently learning about LLMs.</li>
-    <li>💫 How to reach me: <a href="mailto:hctanmay@gmail.com">gmail</a>, <a href="https://www.linkedin.com/in/hctanmay">linkedin</a></li>
-    <li>😄 Pronouns: He/Him</li>
-    <li>➰ Fun fact: Rabbits can swim!</li>
-  </ul>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
+    <img src="assets/light.svg" width="100%" alt="Tanmay drawn across my GitHub contribution graph">
+  </picture>
+</p>
+<p align="center">Building software that thinks, reasons, and acts.</p>
 
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmayc07&layout=compact&hide=Jupyter+Notebook,CSS,HTML" height="195" width="400"></a>
-<!-- <a href="https://github.com/LordDashMe/github-contribution-stats/"><img src="https://github-contribution-stats.vercel.app/api/?username=tanmayc07" width="300" height="193"></a> -->
-</p> 
+<h3>Currently building</h3>
 
+<p><strong>Finloop</strong> · <sub>Private</sub><br>
+A multi-turn agent for accounts receivable that matches incoming payments to invoices.</p>
 
+<h3>Recent projects</h3>
 
+<p><a href="https://github.com/tanmayc07/cplib"><strong>cplib ↗</strong></a> &nbsp; Competitive programming solutions for AtCoder, Codeforces and CodeChef.<br>
+<sub>Python · C++ · Updated Jul 08, 2026</sub></p>
 
+<p><a href="https://github.com/tanmayc07/Advent-of-Code"><strong>Advent-of-Code ↗</strong></a> &nbsp; Advent of Code solutions.<br>
+<sub>Python · Updated Dec 08, 2025</sub></p>
 
-</a>  <a href="https://archiveprogram.github.com/"><img src="https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif" width="40" height="40"></a>
-</a>  <a href="https://github.com/pricing"><img src="https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif" width="40" height="40"></a>
+<p><a href="https://github.com/tanmayc07/small-projects"><strong>small-projects ↗</strong></a> &nbsp; Small projects in different languages for learning purposes.<br>
+<sub>Zig · Rust · C · Updated Dec 20, 2025</sub></p>
+
+<hr>
+<p align="center"><a href="https://techtracer.pages.dev">Website</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/hctanmay">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:hctanmay@gmail.com">Email</a></p>
